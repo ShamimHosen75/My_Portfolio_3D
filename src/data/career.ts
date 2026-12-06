@@ -17,13 +17,6 @@ export const career: CareerItem[] = [
   },
   {
     title: "Web Developer",
-    place: "Ashma Tech Limited",
-    year: "2026",
-    description:
-      "Leading full-stack development with React, Next.js and Node.js, building backends on Supabase and Firebase, and shipping WooCommerce stores with Woodmart and Elementor.",
-  },
-  {
-    title: "Web Developer",
     place: "Radius ICT",
     year: "2025",
     description:
