@@ -9,9 +9,54 @@ export interface Project {
   image: string;
   live?: string;
   code?: string;
+  /** Admin panel link, with optional demo login shown on the card. */
+  admin?: {
+    url: string;
+    email?: string;
+    password?: string;
+  };
 }
 
 export const projects: Project[] = [
+  {
+    name: "Edumise",
+    category: "School Website & Management System",
+    description:
+      "A bilingual (English & Bengali) school website and management system — a public site with notice board, admissions, academics and results, plus a secure portal where teachers, staff and students sign in with their email, mobile number or student ID.",
+    tools: "Next.js, TypeScript, Tailwind CSS, Vercel",
+    image: "/images/projects/edumise.webp",
+    live: "https://edumise.vercel.app/",
+    admin: { url: "https://edumise.vercel.app/en/login" },
+  },
+  {
+    name: "Thobeian",
+    category: "Islamic Fashion E-commerce Store",
+    description:
+      "A premium e-commerce store for thobes, panjabis, kabli and pajamas — collection and fabric browsing, wishlist, cart, cash-on-delivery checkout, order tracking, live chat and full English/Bengali support.",
+    tools: "Next.js, TypeScript, Tailwind CSS, Supabase",
+    image: "/images/projects/thobeian.webp",
+    live: "https://thobeian.com/",
+  },
+  {
+    name: "Resovia",
+    category: "Hotel & Resort Management Platform",
+    description:
+      "A property management platform for hotels, resorts and guesthouses in Bangladesh — daily operations, room readiness, guest experience and business numbers in one place, priced per room with English and Bengali support.",
+    tools: "Next.js, TypeScript, Tailwind CSS, Vercel",
+    image: "/images/projects/resovia.webp",
+    live: "https://resovia-pos.vercel.app/",
+    admin: { url: "https://resovia-pos.vercel.app/sign-in" },
+  },
+  {
+    name: "DineNest",
+    category: "Restaurant POS & Management System",
+    description:
+      "An all-in-one restaurant management system — POS, kitchen display, orders, customers, suppliers, inventory with low-stock alerts, purchases, reports and multi-branch analytics for dine-in, takeaway and delivery.",
+    tools: "React, TypeScript, Vite, Tailwind CSS, Recharts, Vercel",
+    image: "/images/projects/dinenest.webp",
+    live: "https://dinenest.vercel.app/",
+    admin: { url: "https://dinenest-pos.vercel.app/" },
+  },
   {
     name: "DeenHub",
     category: "Islamic App & Mosque Management",
