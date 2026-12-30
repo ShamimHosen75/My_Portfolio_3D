@@ -78,10 +78,16 @@ export function Work() {
                   <p className="text-sm font-medium">Tools and features</p>
                   <p className="mt-1 text-xs text-muted md:text-sm">{p.tools}</p>
                 </div>
-                <div className="flex gap-4 text-xs font-medium tracking-wide uppercase">
+                <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs font-medium tracking-wide uppercase">
                   {p.live && (
                     <a href={p.live} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1 border-b border-text/30 pb-0.5 hover:border-accent hover:text-accent">
                       Live site <ArrowUpRight className="h-3 w-3" />
+                      <span className="sr-only">for {p.name} (opens in a new tab)</span>
+                    </a>
+                  )}
+                  {p.admin && (
+                    <a href={p.admin.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 border-b border-text/30 pb-0.5 hover:border-accent hover:text-accent">
+                      Admin login <ArrowUpRight className="h-3 w-3" />
                       <span className="sr-only">for {p.name} (opens in a new tab)</span>
                     </a>
                   )}
@@ -92,6 +98,12 @@ export function Work() {
                     </a>
                   )}
                 </div>
+                {p.admin?.email && p.admin.password && (
+                  <p className="text-xs text-muted">
+                    Demo login: <span className="font-mono text-text select-all">{p.admin.email}</span> /{" "}
+                    <span className="font-mono text-text select-all">{p.admin.password}</span>
+                  </p>
+                )}
               </div>
             );
             const image = (
